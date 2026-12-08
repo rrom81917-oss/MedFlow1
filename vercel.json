@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/healthz", "destination": "/api/index.js" },
+    { "source": "/api/state-bridge/(.*)", "destination": "/api/index.js" },
+    { "source": "/api/pharmacy/(.*)", "destination": "/api/index.js" },
+    { "source": "/v1.0/(.*)", "destination": "/api/index.js" }
+  ]
+}
